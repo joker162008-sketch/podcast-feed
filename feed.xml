@@ -7,7 +7,7 @@
     <description>一个四十岁 IT 人的重新出发手记。聊中年转型与职业变化，聊离开职场之后的重新学习、个人成长与人生重启。四十岁不是句号，只是逗号。</description>
     <language>zh-cn</language>
     <copyright>© 2026 derex</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 13:49:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:12:06 +0000</lastBuildDate>
     <generator>podcast-publisher</generator>
     <image>
       <url>https://joker162008-sketch.github.io/podcast-feed/cover.jpg</url>
@@ -23,6 +23,10 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>derex</itunes:name>
+      <itunes:email>kerry@muse.ai</itunes:email>
+    </itunes:owner>
     <item>
       <title>弯路，也算数</title>
       <description>回头看这一路，走过不少弯路：失败的、删掉的、登不到的、硬撑过的，都有。以前觉得这些弯路都是白走的，这一篇聊后来的明白：弯路都算数——失败教会分清作品和自己，删掉的项目教会认清沉没成本、及时停下来。博客系列第 20 篇，Eric 配音朗读。</description>
