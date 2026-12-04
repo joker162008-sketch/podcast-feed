@@ -3,6 +3,7 @@ episodes:
 - episode: 1
   title: 四十岁，只是逗号
   description: 没有脚本，没有嘉宾。聊聊四十岁，聊聊离开公司这两年发生的变化：当时间被还回来，经验里没有过时的判断力还在；AI 这样的新工具，又把起跑线重新拉平。四十岁不是句号，只是逗号。
+  subtitle: 四十岁离开干了十几年的岗位之后，一个 IT 人的重新出发独白
   date: '2026-11-21'
   pub_date: Sat, 21 Nov 2026 08:00:00 +0800
   file: episodes/ep001-2026-11-21.mp3
@@ -15,6 +16,7 @@ episodes:
 - episode: 2
   title: 又是一年冬
   description: 时光匆匆，转眼又是一年冬。聊聊父亲送站时微驼的背，聊聊四十岁这一年的失去和获得：把遗憾打包，留在身后的路口；把温暖收好，装进贴身的口袋。原文：橘歌《时光匆匆，又是一年冬》，本集为改编朗读。
+  subtitle: 时光匆匆又是一年冬：四十岁这一年的失去、获得与父亲送站的背影
   date: '2026-11-22'
   pub_date: Sun, 22 Nov 2026 08:00:00 +0800
   file: episodes/ep002-2026-11-22.mp3
@@ -24,3 +26,263 @@ episodes:
   loudness_lufs: -19.27
   true_peak_dbtp: -4.04
   guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep002-2026-11-22.mp3
+- episode: 3
+  title: 看会了，不等于学会了
+  description: 看说明的时候每一步都明白，轮到自己动手，问题就一个接一个冒出来。这一篇聊聊把听懂当成学会的毛病，和后来给自己立的规矩：学到一个新东西，当天就先做出一个最小的东西来。博客系列第 11 篇，Eric 配音朗读。
+  subtitle: 把听懂当成学会的毛病：学一个新东西，当天先做出一个最小的东西
+  date: '2026-11-26'
+  pub_date: Thu, 26 Nov 2026 08:00:00 +0800
+  file: episodes/ep003-2026-11-26.mp3
+  length: 12952481
+  duration: 00:08:52
+  duration_seconds: 532.02
+  loudness_lufs: -19.27
+  true_peak_dbtp: -4.17
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep003-2026-11-26.mp3
+- episode: 4
+  title: 等待，也是一种功夫
+  description: 交上去之后就是等：前面有多少人看不见，什么时候轮到自己不知道，等久了心就乱了。这一篇聊等待为什么最耗人，和后来学会的两件事——等的时候把下一件事准备好，给等待设一个自己的期限。博客系列第 12 篇，Eric 配音朗读。
+  subtitle: 等待为什么最耗人：等的时候准备下一件事，给等待设一个自己的期限
+  date: '2026-11-26'
+  pub_date: Thu, 26 Nov 2026 08:00:00 +0800
+  file: episodes/ep004-2026-11-26.mp3
+  length: 13003807
+  duration: 00:08:54
+  duration_seconds: 534.16
+  loudness_lufs: -19.26
+  true_peak_dbtp: -4.08
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep004-2026-11-26.mp3
+- episode: 5
+  title: 最怕的不是学不会，是被人看出来不会
+  description: 四十多岁学新东西，最难的不是学不会，是不敢承认不会：怕一问就露馅，先装懂，回去一个人慢慢琢磨，琢磨不明白就放下。这一篇聊怎么把问题写具体、先承认不懂、一小步一小步往前走。博客系列第 1 篇，Eric 配音朗读。
+  subtitle: 中年人学新东西，最大的一关不是智商，是面子
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep005-2026-12-04.mp3
+  length: 12403022
+  duration: 00:08:29
+  duration_seconds: 509.14
+  loudness_lufs: -19.27
+  true_peak_dbtp: -3.63
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep005-2026-12-04.mp3
+- episode: 6
+  title: 免费的东西，贵在时间
+  description: 网上到处是免费工具、免费电脑，可走过一遭才明白：免费的东西，贵的是时间。排队等待、额度用完、规则说变就变，花的都是自己的时间。这一篇聊怎么算时间这笔账：动手之前先问三个问题，每天只定一件主要的事。博客系列第 2 篇，Eric 配音朗读。
+  subtitle: 免费的代价不在钱包里，在时间里
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep006-2026-12-04.mp3
+  length: 13059178
+  duration: 00:08:56
+  duration_seconds: 536.46
+  loudness_lufs: -19.26
+  true_peak_dbtp: -3.39
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep006-2026-12-04.mp3
+- episode: 7
+  title: 信息多，不等于学得多
+  description: 手机一打开全是教你的，标题一个比一个响，收藏夹越来越满，心里却越来越空。这一篇聊怎么筛信息：能不能照着做出来、是不是只讲一件事、有没有讲失败，最后还要自己动手试一次，试过才算数。博客系列第 3 篇，Eric 配音朗读。
+  subtitle: 收藏不等于学会：先筛一遍，再动手试一次
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep007-2026-12-04.mp3
+  length: 13518691
+  duration: 00:09:16
+  duration_seconds: 555.58
+  loudness_lufs: -19.26
+  true_peak_dbtp: -3.32
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep007-2026-12-04.mp3
+- episode: 8
+  title: 先做完，再说完美
+  description: 事情还没开始，就先想着文案、画面、声音样样完美，结果东西一直拖着不发：不发就不会被笑，可不发也永远不知道问题在哪。这一篇聊后来逼自己的办法：先把东西做完、先发出去——做完不是做到完美，是做到完整。博客系列第 4 篇，Eric 配音朗读。
+  subtitle: 怕被笑而一直不发：做完的意思不是完美，是完整
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep008-2026-12-04.mp3
+  length: 13127787
+  duration: 00:08:59
+  duration_seconds: 539.32
+  loudness_lufs: -19.27
+  true_peak_dbtp: -3.39
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep008-2026-12-04.mp3
+- episode: 9
+  title: 别等准备好了再开始
+  description: 学新东西要准备到什么程度才能开始？这一篇的回答是：别等准备好了再开始，准备是永远做不完的。准备和动手不是先后的关系，是交替的关系：准备一点、动手一点，遇到问题再回去准备。博客系列第 5 篇，Eric 配音朗读。
+  subtitle: 准备和动手不是先后，是交替着往前走
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep009-2026-12-04.mp3
+  length: 13173889
+  duration: 00:09:01
+  duration_seconds: 541.24
+  loudness_lufs: -19.26
+  true_peak_dbtp: -3.5
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep009-2026-12-04.mp3
+- episode: 10
+  title: 有工具，不等于会用
+  description: 工具装得越来越多，就越觉得自己快学会了；真要动手，打开一个不知道从哪下手，打开另一个想不起来是干什么的。这一篇聊囤工具的踏实感为什么是假的：就像厨房里摆满了刀，不代表会做菜。博客系列第 6 篇，Eric 配音朗读。
+  subtitle: 囤工具不是学会：刀再多，不代表会做菜
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep010-2026-12-04.mp3
+  length: 13109318
+  duration: 00:08:59
+  duration_seconds: 538.54
+  loudness_lufs: -19.27
+  true_peak_dbtp: -3.42
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep010-2026-12-04.mp3
+- episode: 11
+  title: 先把问题写下来，再开口问
+  description: 同样一个问题，问法不同，得到的答案天差地别。只会说一句「我不会」，别人无从帮起。这一篇聊提问的方法：问之前先写下来——卡在哪一步、前面做了什么、页面上出现了什么、已经试过什么；写到一半，答案常常自己就出来了。博客系列第 7 篇，Eric 配音朗读。
+  subtitle: 同样的问题，问法不同，答案天差地别
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep011-2026-12-04.mp3
+  length: 13240241
+  duration: 00:09:04
+  duration_seconds: 544.0
+  loudness_lufs: -19.27
+  true_peak_dbtp: -4.11
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep011-2026-12-04.mp3
+- episode: 12
+  title: 一次失败，只说明这条路不通
+  description: 一次失败，只说明这条路不通，不说明这个人不通。这一篇聊被打回两次之后怎么走出来：逼着自己把失败写下来，不写感受、只写事实，拆开看全是具体问题——要么改、要么绕、要么放下，没有一个问题叫「我这个人不行」。博客系列第 8 篇，Eric 配音朗读。
+  subtitle: 不说明这个人不通：把失败拆开，全是具体问题
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep012-2026-12-04.mp3
+  length: 13613858
+  duration: 00:09:20
+  duration_seconds: 559.54
+  loudness_lufs: -19.26
+  true_peak_dbtp: -4.05
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep012-2026-12-04.mp3
+- episode: 13
+  title: 慢，是我的节奏
+  description: 别人一天做完的事我要做好几天，别人看一遍就懂的我要看好几遍，急着赶就想走捷径，绕的路反而更远。这一篇聊慢：慢不是问题，是这个年纪的节奏——每天只定一件主要的事，一天推进一点，一个月就是三十点。博客系列第 9 篇，Eric 配音朗读。
+  subtitle: 每天只定一件主要的事：一天一点，一个月就是三十点
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep013-2026-12-04.mp3
+  length: 13585584
+  duration: 00:09:18
+  duration_seconds: 558.38
+  loudness_lufs: -19.27
+  true_peak_dbtp: -3.97
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep013-2026-12-04.mp3
+- episode: 14
+  title: 跟着别人做，越做越别扭
+  description: 看别人做得热闹就跟着做，花不是自己的花，样子不是自己的样子，做出来的东西自己看了都别扭。这一篇聊跟风为什么走不通：别人的路是按别人的经历、时间和样子走出来的，照着走，走不通自己的脚；要回头看自己有什么。博客系列第 10 篇，Eric 配音朗读。
+  subtitle: 别人的路走不通自己的脚：回头看自己有什么
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep014-2026-12-04.mp3
+  length: 13547550
+  duration: 00:09:17
+  duration_seconds: 556.8
+  loudness_lufs: -19.26
+  true_peak_dbtp: -3.85
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep014-2026-12-04.mp3
+- episode: 15
+  title: 被否的是一件作品，不是我这个人
+  description: 作品被否的那一刻，第一反应不是怀疑作品，是怀疑自己这个人：是不是老了、是不是本来就不适合。这一篇聊怎么从这种感觉里出来：被否的是一件作品，不是我这个人，把这两件事分开，人就不会一直往里陷。博客系列第 13 篇，Eric 配音朗读。
+  subtitle: 满心期待被否之后，先学会把作品和人分开
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep015-2026-12-04.mp3
+  length: 13935003
+  duration: 00:09:33
+  duration_seconds: 572.92
+  loudness_lufs: -19.27
+  true_peak_dbtp: -4.07
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep015-2026-12-04.mp3
+- episode: 16
+  title: 方向错了，就删掉重来
+  description: 一个项目做到一半，发现方向错了，却舍不得删：花了那么多时间、备了那么多素材、改了那么多遍，删了不就等于白干了吗。这一篇聊沉没成本怎么压着人硬撑错的方向，以及后来想明白的：硬撑的代价，比删掉更大。博客系列第 14 篇，Eric 配音朗读。
+  subtitle: 沉没成本压着人：删掉的代价，比硬撑的代价小
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep016-2026-12-04.mp3
+  length: 12976153
+  duration: 00:08:53
+  duration_seconds: 533.0
+  loudness_lufs: -19.26
+  true_peak_dbtp: -4.02
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep016-2026-12-04.mp3
+- episode: 17
+  title: 家里人不理解，先别急着讲道理
+  description: 整天对着电脑忙，家里人只看到花了时间、没见着结果，问一句「这是在干什么」，还答不上来。这一篇聊和家里人沟通的教训：越急着讲道理，越说不清；饼是画出来的，成果是做出来的——东西做出来摆在眼前，不用讲，人就看明白了。博客系列第 15 篇，Eric 配音朗读。
+  subtitle: 饼是画出来的，成果是做出来的：摆在眼前，不用讲
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep017-2026-12-04.mp3
+  length: 13650773
+  duration: 00:09:21
+  duration_seconds: 561.08
+  loudness_lufs: -19.26
+  true_peak_dbtp: -4.13
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep017-2026-12-04.mp3
+- episode: 18
+  title: 钱要花在刀刃上
+  description: 看到付费工具一个个都说自己好用、省时、快，心里痒痒，总觉得买了就能出成果。这一篇聊花钱的规矩：每一分钱都要花在刀刃上——今天必须做的事，没有花钱的办法就先走不花钱的路，走通了再考虑花钱升级，走不通再看花钱能不能解决。博客系列第 16 篇，Eric 配音朗读。
+  subtitle: 先走不花钱的路：走通了，再考虑花钱升级
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep018-2026-12-04.mp3
+  length: 13196421
+  duration: 00:09:02
+  duration_seconds: 542.18
+  loudness_lufs: -19.26
+  true_peak_dbtp: -4.11
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep018-2026-12-04.mp3
+- episode: 19
+  title: 先想清楚，给谁看
+  description: 东西做出来自己看着挺好，发出去却没人看，一开始怪东西做得不够好，做得更好再发，还是没人看。这一篇聊后来才发现的问题：不知道东西是给谁的，就等于谁也不看；先把观众的样子想清楚，东西才做得出去。博客系列第 17 篇，Eric 配音朗读。
+  subtitle: 东西再好，不知道给谁，就等于谁也不看
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep019-2026-12-04.mp3
+  length: 13969585
+  duration: 00:09:34
+  duration_seconds: 574.36
+  loudness_lufs: -19.26
+  true_peak_dbtp: -4.18
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep019-2026-12-04.mp3
+- episode: 20
+  title: 想放弃时，先分清累了还是错了
+  description: 做了一段时间，东西做了不少，结果还没来，那个晚上坐在电脑前，稿子写了一半，人就是不想动了。这一篇聊想放弃的时候怎么办：先别急着放弃，先分清是累了还是错了——累了就歇，错了就改；分不清，人就卡在放弃里出不来。博客系列第 18 篇，Eric 配音朗读。
+  subtitle: 累了就歇，错了就改：分不清，就一直卡在放弃里
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep020-2026-12-04.mp3
+  length: 13448389
+  duration: 00:09:13
+  duration_seconds: 552.66
+  loudness_lufs: -19.27
+  true_peak_dbtp: -4.02
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep020-2026-12-04.mp3
+- episode: 21
+  title: 坚持，不是硬撑
+  description: 以前以为坚持就是硬撑：存着、熬着、不回头，撑到后来人垮了，事也没成。这一篇聊后来改过来的理解：坚持不是硬撑，是会调整——调整目标、调整节奏、调整打法；目标太高就调低一点，低到今天能做完的程度。博客系列第 19 篇，Eric 配音朗读。
+  subtitle: 坚持是会调整：把目标调低到今天能做完的程度
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep021-2026-12-04.mp3
+  length: 14147171
+  duration: 00:09:42
+  duration_seconds: 581.76
+  loudness_lufs: -19.26
+  true_peak_dbtp: -4.06
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep021-2026-12-04.mp3
+- episode: 22
+  title: 弯路，也算数
+  description: 回头看这一路，走过不少弯路：失败的、删掉的、登不到的、硬撑过的，都有。以前觉得这些弯路都是白走的，这一篇聊后来的明白：弯路都算数——失败教会分清作品和自己，删掉的项目教会认清沉没成本、及时停下来。博客系列第 20 篇，Eric 配音朗读。
+  subtitle: 失败是学费：弯路教我的东西，顺路教不了
+  date: '2026-12-04'
+  pub_date: Fri, 04 Dec 2026 08:00:00 +0800
+  file: episodes/ep022-2026-12-04.mp3
+  length: 12947895
+  duration: 00:08:52
+  duration_seconds: 531.82
+  loudness_lufs: -19.26
+  true_peak_dbtp: -4.17
+  guid: https://joker162008-sketch.github.io/podcast-feed/episodes/ep022-2026-12-04.mp3
